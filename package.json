@@ -4,13 +4,13 @@
   "description": "Moltbot 可视化配置启动器 - 告别命令行，轻松配置和管理你的 AI 助手",
   "author": "Moltbot Community",
   "license": "MIT",
-  "homepage": "https://github.com/MnegYu/moltbot-launcher",
+  "homepage": "https://github.com/wanggenfa1026/moltbot-launcher",
   "repository": {
     "type": "git",
-    "url": "https://github.com/MnegYu/moltbot-launcher.git"
+    "url": "https://github.com/wanggenfa1026/moltbot-launcher.git"
   },
   "bugs": {
-    "url": "https://github.com/MnegYu/moltbot-launcher/issues"
+    "url": "https://github.com/wanggenfa1026/moltbot-launcher/issues"
   },
   "keywords": [
     "moltbot",

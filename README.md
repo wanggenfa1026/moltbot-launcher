@@ -57,7 +57,7 @@ Moltbot Launcher 是 [Moltbot](https://github.com/moltbot/moltbot) 的官方桌�
 
 ### 方式一：下载安装包（推荐）
 
-前往 [Releases](https://github.com/MnegYu/moltbot-launcher/releases) 页面下载最新版本：
+前往 [Releases](https://github.com/wanggenfa1026/moltbot-launcher/releases) 页面下载最新版本：
 
 - `Moltbot Launcher-x.x.x-x64.exe` - 安装版
 - `Moltbot Launcher-x.x.x-portable.exe` - 便携版（免安装）
@@ -66,7 +66,7 @@ Moltbot Launcher 是 [Moltbot](https://github.com/moltbot/moltbot) 的官方桌�
 
 ```bash
 # 克隆仓库
-git clone https://github.com/MnegYu/moltbot-launcher.git
+git clone https://github.com/wanggenfa1026/moltbot-launcher.git
 cd moltbot-launcher
 
 # 安装依赖
@@ -272,7 +272,7 @@ npm install -g moltbot
 
 - [Moltbot 主项目](https://github.com/moltbot/moltbot)
 - [Moltbot 文档](https://docs.moltbot.dev/)
-- [问题反馈](https://github.com/MnegYu/moltbot-launcher/issues)
+- [问题反馈](https://github.com/wanggenfa1026/moltbot-launcher/issues)
 
 ---
 
