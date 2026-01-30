@@ -1,0 +1,86 @@
+{
+  "name": "moltbot-launcher",
+  "version": "1.0.0",
+  "description": "Moltbot 可视化配置启动器 - 告别命令行，轻松配置和管理你的 AI 助手",
+  "author": "Moltbot Community",
+  "license": "MIT",
+  "homepage": "https://github.com/your-username/moltbot-launcher",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/your-username/moltbot-launcher.git"
+  },
+  "bugs": {
+    "url": "https://github.com/your-username/moltbot-launcher/issues"
+  },
+  "keywords": [
+    "moltbot",
+    "ai",
+    "chatbot",
+    "gateway",
+    "configurator",
+    "launcher",
+    "electron",
+    "desktop"
+  ],
+  "main": "electron/main.js",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "electron": "electron .",
+    "electron:dev": "concurrently \"vite\" \"wait-on http://localhost:5173 && electron .\"",
+    "electron:build": "vite build && electron-builder --win --x64",
+    "electron:build:dir": "vite build && electron-builder --win --x64 --dir"
+  },
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.2.1",
+    "concurrently": "^8.2.2",
+    "electron": "^28.1.0",
+    "electron-builder": "^24.9.1",
+    "vite": "^5.0.10",
+    "wait-on": "^7.2.0"
+  },
+  "build": {
+    "appId": "com.moltbot.launcher",
+    "productName": "Moltbot Launcher",
+    "copyright": "Copyright © 2026 Moltbot Community",
+    "publish": null,
+    "directories": {
+      "output": "release",
+      "buildResources": "build"
+    },
+    "files": [
+      "dist/**/*",
+      "electron/**/*",
+      "package.json"
+    ],
+    "extraResources": [],
+    "win": {
+      "target": [
+        {
+          "target": "nsis",
+          "arch": ["x64"]
+        },
+        {
+          "target": "portable",
+          "arch": ["x64"]
+        }
+      ],
+      "artifactName": "${productName}-${version}-${arch}.${ext}"
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "allowElevation": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "Moltbot Launcher"
+    },
+    "portable": {
+      "artifactName": "${productName}-${version}-portable.${ext}"
+    }
+  }
+}
